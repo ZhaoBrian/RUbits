@@ -1,6 +1,6 @@
 import Webcam from "react-webcam";
 import React from "react";
-import DSPlay from "/build/client/diamondsinall.jfif";
+//import DSPlay from "/public/diamondsinall.jfif";
 import { sendImages } from "../api";
 import { Link } from "react-router";
 import Provisual from "~/components/provisual";
@@ -238,7 +238,7 @@ export default function Welcome() {
                         >
 
                             <img
-                                src={DSPlay}
+                                src="/diamondsinall.jfif"
                                 alt="Digital Signal Processing Logo"
                                 className="w-full max-w-[360px] mx-auto rounded-xl"
                                 style={{
