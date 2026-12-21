@@ -64,9 +64,7 @@ export default function Welcome() {
                     <div
                         className="w-9 h-9 rounded-lg flex items-center justify-center font-bold cube-color"
                         style={{
-                            // background:
-                            //     "linear-gradient(135deg, #fff, #777)",
-                            color: "#111"
+                            color: "#101"
                         }}
                     >
                         𓃑
