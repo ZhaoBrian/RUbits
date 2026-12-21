@@ -73,7 +73,7 @@ export default function Welcome() {
                     <span
                         className="font-semibold tracking-wide"
                     >
-                        RUbit's
+                        RUbits
                     </span>
                 </div>
 
