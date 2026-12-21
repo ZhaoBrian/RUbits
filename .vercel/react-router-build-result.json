@@ -1,0 +1,125 @@
+{
+  "buildManifest": {
+    "serverBundles": {
+      "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0": {
+        "id": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
+        "file": "build/server/nodejs_eyJydW50aW1lIjoibm9kZWpzIn0/index.js",
+        "config": {
+          "runtime": "nodejs"
+        }
+      }
+    },
+    "routeIdToServerBundleId": {
+      "welcome/welcome": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
+      "routes/cube": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0",
+      "routes/api.solve-cube": "nodejs_eyJydW50aW1lIjoibm9kZWpzIn0"
+    },
+    "routes": {
+      "root": {
+        "id": "root",
+        "file": "app/root.tsx",
+        "path": "",
+        "config": {}
+      },
+      "welcome/welcome": {
+        "id": "welcome/welcome",
+        "parentId": "root",
+        "file": "app/welcome/welcome.tsx",
+        "index": true,
+        "config": {
+          "runtime": "nodejs"
+        }
+      },
+      "routes/cube": {
+        "id": "routes/cube",
+        "parentId": "root",
+        "file": "app/routes/cube.tsx",
+        "path": "cube",
+        "config": {
+          "runtime": "nodejs"
+        }
+      },
+      "routes/api.solve-cube": {
+        "id": "routes/api.solve-cube",
+        "parentId": "root",
+        "file": "app/routes/api.solve-cube.ts",
+        "path": "api/solve-cube",
+        "config": {
+          "runtime": "nodejs"
+        }
+      }
+    }
+  },
+  "reactRouterConfig": {
+    "appDirectory": "C:/Users/brian/RUbits/app",
+    "basename": "/",
+    "buildDirectory": "C:/Users/brian/RUbits/build",
+    "future": {
+      "unstable_optimizeDeps": false,
+      "unstable_subResourceIntegrity": false,
+      "unstable_trailingSlashAwareDataRequests": false,
+      "v8_middleware": false,
+      "v8_splitRouteModules": false,
+      "v8_viteEnvironmentApi": false
+    },
+    "routes": {
+      "root": {
+        "id": "root",
+        "file": "root.tsx",
+        "path": ""
+      },
+      "welcome/welcome": {
+        "id": "welcome/welcome",
+        "parentId": "root",
+        "file": "welcome/welcome.tsx",
+        "index": true
+      },
+      "routes/cube": {
+        "id": "routes/cube",
+        "parentId": "root",
+        "file": "routes/cube.tsx",
+        "path": "cube"
+      },
+      "routes/api.solve-cube": {
+        "id": "routes/api.solve-cube",
+        "parentId": "root",
+        "file": "routes/api.solve-cube.ts",
+        "path": "api/solve-cube"
+      }
+    },
+    "routeDiscovery": {
+      "mode": "lazy",
+      "manifestPath": "/__manifest"
+    },
+    "serverBuildFile": "index.js",
+    "serverModuleFormat": "esm",
+    "ssr": true,
+    "allowedActionOrigins": false,
+    "unstable_routeConfig": [
+      {
+        "id": "root",
+        "path": "",
+        "file": "root.tsx",
+        "children": [
+          {
+            "file": "welcome/welcome.tsx",
+            "index": true
+          },
+          {
+            "file": "routes/cube.tsx",
+            "path": "cube"
+          },
+          {
+            "file": "routes/api.solve-cube.ts",
+            "path": "api/solve-cube"
+          }
+        ]
+      }
+    ]
+  },
+  "viteConfig": {
+    "build": {
+      "assetsDir": "assets"
+    }
+  }
+}
